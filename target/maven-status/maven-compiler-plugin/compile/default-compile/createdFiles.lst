@@ -1,0 +1,12 @@
+com\performancelab\benchmark\HashMapBenchmark.class
+com\performancelab\experiment\HashMapExperiment.class
+com\performancelab\App.class
+com\performancelab\benchmark\ArrayListBenchmark.class
+com\performancelab\benchmark\IterationBenchmark.class
+com\performancelab\generator\ProductGenerator.class
+com\performancelab\experiment\IterationExperiment.class
+com\performancelab\experiment\MembershipExperiment.class
+com\performancelab\benchmark\MembershipBenchmark.class
+com\performancelab\experiment\ArrayListExperiment.class
+com\performancelab\experiment\ProductEqualityExperiment.class
+com\performancelab\model\Product.class
